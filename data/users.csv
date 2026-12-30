@@ -1,5 +1,5 @@
 username,full_name,state,groups,sudo_profile,login_shell,public_key_file
-ravi,Ravi Kumar,absent,developers,none,/sbin/nologin,keys/ravi.pub
+ravi,Ravi Kumar,present,developers,none,/sbin/nologin,keys/ravi.pub
 tharun,Tharun Kumar,present,devops,none,/bin/bash,keys/tharun.pub
 ram,Abhi Ram,present,webadmins,none,/bin/bash,keys/ram.pub
 john,John White,present,angeles,none,/bin/bash,keys/john.pub
