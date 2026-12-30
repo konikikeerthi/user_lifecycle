@@ -1,6 +1,6 @@
 
 ---
-- name: Linux Users Lifecycle Management
+- name: Linux User Lifecycle Management
   hosts: linux_targets
   become: true
   gather_facts: false
